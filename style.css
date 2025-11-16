@@ -1,0 +1,28 @@
+/* Upload Photo */
+.upload-photo input[type="file"]{
+    margin-top:15px;
+    padding:5px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+/* Social Icons Styling */
+.social-links a{
+    font-size:22px;
+    margin:10px;
+    padding:10px;
+    background:#6c63ff;
+    color:white;
+    border-radius:50%;
+    text-decoration:none;
+    display:inline-flex;
+    justify-content:center;
+    align-items:center;
+    width:45px;
+    height:45px;
+    transition:0.3s;
+}
+
+.social-links a:hover{
+    background:#4b44d6;
+}
